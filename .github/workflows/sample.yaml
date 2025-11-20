@@ -1,0 +1,27 @@
+# name: testing
+# on:
+#     push:
+#         branches:
+#         - master
+# jobs:
+#     deployment:
+#         runs-on: self-hosted
+#         steps:
+#         - name:
+#           run: | 
+
+
+
+name: testing
+on:
+    push:
+        branches:
+        - master
+jobs:
+    deployment:
+        runs-on: self-hosted
+        steps:
+        - name: prep
+          run: |
+            echo "prepping"
+
